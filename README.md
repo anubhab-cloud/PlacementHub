@@ -50,7 +50,7 @@ The exact routes, providers, and data persistence behavior should be confirmed a
 
 | Area | Technology |
 |---|---|
-| Web application | Next.js 14 |
+| Web application | Next.js 16 |
 | Code editor | Monaco Editor |
 | Code execution | Judge0 CE API |
 | AI integration | Google Gemini API |
